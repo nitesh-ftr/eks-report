@@ -1,0 +1,695 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Kubernetes Cluster Report</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 20px;
+            background-color: #f5f5f5;
+        }
+        .container {
+            background-color: white;
+            padding: 20px;
+            border-radius: 5px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        }
+        h1, h2 {
+            color: #333;
+            border-bottom: 2px solid #eee;
+            padding-bottom: 10px;
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 20px 0;
+            background-color: white;
+        }
+        th, td {
+            padding: 12px;
+            text-align: left;
+            border: 1px solid #ddd;
+        }
+        th {
+            background-color: #f8f9fa;
+            font-weight: bold;
+        }
+        tr:nth-child(even) {
+            background-color: #f8f9fa;
+        }
+        tr:hover {
+            background-color: #f2f2f2;
+        }
+        .timestamp {
+            color: #666;
+            font-style: italic;
+            margin-bottom: 20px;
+        }
+        .node-info {
+            margin: 20px 0;
+            padding: 15px;
+            border: 1px solid #ddd;
+            border-radius: 5px;
+        }
+        .label-item {
+            margin: 5px 0;
+            padding: 5px;
+            background-color: #e9ecef;
+            border-radius: 3px;
+            display: inline-block;
+            margin-right: 5px;
+        }
+        .taint-item {
+            margin: 5px 0;
+            padding: 5px;
+            background-color: #fff3cd;
+            border-radius: 3px;
+            display: inline-block;
+            margin-right: 5px;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Kubernetes Cluster Report</h1>
+        <div class="timestamp">Generated on: 2025-05-13 12:09:48</div>
+
+        <h2>Node Details</h2>
+        
+        <div class="node-info">
+            <h3>Node: ip-10-214-180-78.ec2.internal</h3>
+            <h4>Labels:</h4>
+            
+            <div class="label-item">beta.kubernetes.io/arch: amd64</div>
+            
+            <div class="label-item">beta.kubernetes.io/instance-type: c5.2xlarge</div>
+            
+            <div class="label-item">beta.kubernetes.io/os: linux</div>
+            
+            <div class="label-item">eks.amazonaws.com/capacityType: ON_DEMAND</div>
+            
+            <div class="label-item">eks.amazonaws.com/nodegroup: pprd-hansen-pprdNg129v320250306223541856700000001</div>
+            
+            <div class="label-item">eks.amazonaws.com/nodegroup-image: ami-0f4634c92baffff59</div>
+            
+            <div class="label-item">eks.amazonaws.com/sourceLaunchTemplateId: lt-0c13ede23993df8a4</div>
+            
+            <div class="label-item">eks.amazonaws.com/sourceLaunchTemplateVersion: 1</div>
+            
+            <div class="label-item">failure-domain.beta.kubernetes.io/region: us-east-1</div>
+            
+            <div class="label-item">failure-domain.beta.kubernetes.io/zone: us-east-1d</div>
+            
+            <div class="label-item">k8s.io/cloud-provider-aws: 773c5ee6980941cc040f2a7144d0c7c8</div>
+            
+            <div class="label-item">kubernetes.io/arch: amd64</div>
+            
+            <div class="label-item">kubernetes.io/hostname: ip-10-214-180-78.ec2.internal</div>
+            
+            <div class="label-item">kubernetes.io/os: linux</div>
+            
+            <div class="label-item">node-type: cs-cpq</div>
+            
+            <div class="label-item">node.kubernetes.io/instance-type: c5.2xlarge</div>
+            
+            <div class="label-item">topology.kubernetes.io/region: us-east-1</div>
+            
+            <div class="label-item">topology.kubernetes.io/zone: us-east-1d</div>
+            
+            
+            <h4>Taints:</h4>
+            
+                <div>No taints</div>
+            
+        </div>
+        
+        <div class="node-info">
+            <h3>Node: ip-10-214-188-243.ec2.internal</h3>
+            <h4>Labels:</h4>
+            
+            <div class="label-item">beta.kubernetes.io/arch: amd64</div>
+            
+            <div class="label-item">beta.kubernetes.io/instance-type: c5.2xlarge</div>
+            
+            <div class="label-item">beta.kubernetes.io/os: linux</div>
+            
+            <div class="label-item">eks.amazonaws.com/capacityType: ON_DEMAND</div>
+            
+            <div class="label-item">eks.amazonaws.com/nodegroup: pprd-hansen-pprdNg129v320250306223541856700000001</div>
+            
+            <div class="label-item">eks.amazonaws.com/nodegroup-image: ami-0f4634c92baffff59</div>
+            
+            <div class="label-item">eks.amazonaws.com/sourceLaunchTemplateId: lt-0c13ede23993df8a4</div>
+            
+            <div class="label-item">eks.amazonaws.com/sourceLaunchTemplateVersion: 1</div>
+            
+            <div class="label-item">failure-domain.beta.kubernetes.io/region: us-east-1</div>
+            
+            <div class="label-item">failure-domain.beta.kubernetes.io/zone: us-east-1a</div>
+            
+            <div class="label-item">k8s.io/cloud-provider-aws: 773c5ee6980941cc040f2a7144d0c7c8</div>
+            
+            <div class="label-item">kubernetes.io/arch: amd64</div>
+            
+            <div class="label-item">kubernetes.io/hostname: ip-10-214-188-243.ec2.internal</div>
+            
+            <div class="label-item">kubernetes.io/os: linux</div>
+            
+            <div class="label-item">node-type: cs-cpq</div>
+            
+            <div class="label-item">node.kubernetes.io/instance-type: c5.2xlarge</div>
+            
+            <div class="label-item">topology.kubernetes.io/region: us-east-1</div>
+            
+            <div class="label-item">topology.kubernetes.io/zone: us-east-1a</div>
+            
+            
+            <h4>Taints:</h4>
+            
+                <div>No taints</div>
+            
+        </div>
+        
+        <div class="node-info">
+            <h3>Node: ip-10-214-188-82.ec2.internal</h3>
+            <h4>Labels:</h4>
+            
+            <div class="label-item">beta.kubernetes.io/arch: amd64</div>
+            
+            <div class="label-item">beta.kubernetes.io/instance-type: c5.2xlarge</div>
+            
+            <div class="label-item">beta.kubernetes.io/os: linux</div>
+            
+            <div class="label-item">eks.amazonaws.com/capacityType: ON_DEMAND</div>
+            
+            <div class="label-item">eks.amazonaws.com/nodegroup: pprd-hansen-pprdNg129v320250306223541856700000001</div>
+            
+            <div class="label-item">eks.amazonaws.com/nodegroup-image: ami-0f4634c92baffff59</div>
+            
+            <div class="label-item">eks.amazonaws.com/sourceLaunchTemplateId: lt-0c13ede23993df8a4</div>
+            
+            <div class="label-item">eks.amazonaws.com/sourceLaunchTemplateVersion: 1</div>
+            
+            <div class="label-item">failure-domain.beta.kubernetes.io/region: us-east-1</div>
+            
+            <div class="label-item">failure-domain.beta.kubernetes.io/zone: us-east-1a</div>
+            
+            <div class="label-item">k8s.io/cloud-provider-aws: 773c5ee6980941cc040f2a7144d0c7c8</div>
+            
+            <div class="label-item">kubernetes.io/arch: amd64</div>
+            
+            <div class="label-item">kubernetes.io/hostname: ip-10-214-188-82.ec2.internal</div>
+            
+            <div class="label-item">kubernetes.io/os: linux</div>
+            
+            <div class="label-item">node-type: cs-cpq</div>
+            
+            <div class="label-item">node.kubernetes.io/instance-type: c5.2xlarge</div>
+            
+            <div class="label-item">topology.kubernetes.io/region: us-east-1</div>
+            
+            <div class="label-item">topology.kubernetes.io/zone: us-east-1a</div>
+            
+            
+            <h4>Taints:</h4>
+            
+                <div>No taints</div>
+            
+        </div>
+        
+
+        <h2>Workload Details</h2>
+        <table>
+            <thead>
+                <tr>
+                    
+                    <th>Namespace</th>
+                    
+                    <th>Name</th>
+                    
+                    <th>Replicas</th>
+                    
+                    <th>Images</th>
+                    
+                    <th>Node Affinity</th>
+                    
+                    <th>Tolerations</th>
+                    
+                    <th>Node Selector</th>
+                    
+                </tr>
+            </thead>
+            <tbody>
+                
+                <tr>
+                    
+                    <td>cert-manager</td>
+                    
+                    <td>cert-manager</td>
+                    
+                    <td>2</td>
+                    
+                    <td>quay.io/jetstack/cert-manager-controller:v1.12.9</td>
+                    
+                    <td>None</td>
+                    
+                    <td>None</td>
+                    
+                    <td>{'kubernetes.io/os': 'linux'}</td>
+                    
+                </tr>
+                
+                <tr>
+                    
+                    <td>cert-manager</td>
+                    
+                    <td>cert-manager-cainjector</td>
+                    
+                    <td>1</td>
+                    
+                    <td>quay.io/jetstack/cert-manager-cainjector:v1.12.9</td>
+                    
+                    <td>None</td>
+                    
+                    <td>None</td>
+                    
+                    <td>{'kubernetes.io/os': 'linux'}</td>
+                    
+                </tr>
+                
+                <tr>
+                    
+                    <td>cert-manager</td>
+                    
+                    <td>cert-manager-webhook</td>
+                    
+                    <td>1</td>
+                    
+                    <td>quay.io/jetstack/cert-manager-webhook:v1.12.9</td>
+                    
+                    <td>None</td>
+                    
+                    <td>None</td>
+                    
+                    <td>{'kubernetes.io/os': 'linux'}</td>
+                    
+                </tr>
+                
+                <tr>
+                    
+                    <td>cpq</td>
+                    
+                    <td>cpq-client-deployment</td>
+                    
+                    <td>1</td>
+                    
+                    <td>hansentech.jfrog.io/cpq-docker-releases/client/cpq-client:4.8.1</td>
+                    
+                    <td>None</td>
+                    
+                    <td>None</td>
+                    
+                    <td>None</td>
+                    
+                </tr>
+                
+                <tr>
+                    
+                    <td>cpq</td>
+                    
+                    <td>cpq-server-deployment</td>
+                    
+                    <td>1</td>
+                    
+                    <td>hansentech.jfrog.io/cpq-docker-releases/server/cpq-server:4.8.1</td>
+                    
+                    <td>None</td>
+                    
+                    <td>None</td>
+                    
+                    <td>None</td>
+                    
+                </tr>
+                
+                <tr>
+                    
+                    <td>cs-dev01</td>
+                    
+                    <td>cs-builder</td>
+                    
+                    <td>0</td>
+                    
+                    <td>hansentech.jfrog.io/catsvcs-docker-releases/catalog-services/cs-builder:6.0.7</td>
+                    
+                    <td>None</td>
+                    
+                    <td>None</td>
+                    
+                    <td>None</td>
+                    
+                </tr>
+                
+                <tr>
+                    
+                    <td>cs-dev01</td>
+                    
+                    <td>cs-core</td>
+                    
+                    <td>1</td>
+                    
+                    <td>hansentech.jfrog.io/catsvcs-docker-releases/catalog-services/cs-core:6.0.21</td>
+                    
+                    <td>None</td>
+                    
+                    <td>None</td>
+                    
+                    <td>None</td>
+                    
+                </tr>
+                
+                <tr>
+                    
+                    <td>cs-dev01</td>
+                    
+                    <td>cs-data-management</td>
+                    
+                    <td>1</td>
+                    
+                    <td>hansentech.jfrog.io/catsvcs-docker-releases/catalog-services/cs-data-management:6.0.8</td>
+                    
+                    <td>None</td>
+                    
+                    <td>None</td>
+                    
+                    <td>None</td>
+                    
+                </tr>
+                
+                <tr>
+                    
+                    <td>cs</td>
+                    
+                    <td>cs-builder</td>
+                    
+                    <td>0</td>
+                    
+                    <td>hansentech.jfrog.io/catsvcs-docker-releases/catalog-services/cs-builder:6.0.7</td>
+                    
+                    <td>None</td>
+                    
+                    <td>None</td>
+                    
+                    <td>None</td>
+                    
+                </tr>
+                
+                <tr>
+                    
+                    <td>cs</td>
+                    
+                    <td>cs-core</td>
+                    
+                    <td>1</td>
+                    
+                    <td>hansentech.jfrog.io/catsvcs-docker-releases/catalog-services/cs-core:6.0.21</td>
+                    
+                    <td>None</td>
+                    
+                    <td>None</td>
+                    
+                    <td>None</td>
+                    
+                </tr>
+                
+                <tr>
+                    
+                    <td>cs</td>
+                    
+                    <td>cs-data-management</td>
+                    
+                    <td>1</td>
+                    
+                    <td>hansentech.jfrog.io/catsvcs-docker-releases/catalog-services/cs-data-management:6.0.8</td>
+                    
+                    <td>None</td>
+                    
+                    <td>None</td>
+                    
+                    <td>None</td>
+                    
+                </tr>
+                
+                <tr>
+                    
+                    <td>default</td>
+                    
+                    <td>ingress-nginx-controller</td>
+                    
+                    <td>2</td>
+                    
+                    <td>registry.k8s.io/ingress-nginx/controller:v1.8.2@sha256:74834d3d25b336b62cabeb8bf7f1d788706e2cf1cfd64022de4137ade8881ff2</td>
+                    
+                    <td>None</td>
+                    
+                    <td>None</td>
+                    
+                    <td>{'kubernetes.io/os': 'linux'}</td>
+                    
+                </tr>
+                
+                <tr>
+                    
+                    <td>dynatrace</td>
+                    
+                    <td>dynatrace-operator</td>
+                    
+                    <td>1</td>
+                    
+                    <td>709825985650.dkr.ecr.us-east-1.amazonaws.com/dynatrace/dynatrace-operator:v1.4.1-1</td>
+                    
+                    <td>{'preferred_during_scheduling_ignored_during_execution': None,
+ 'required_during_scheduling_ignored_during_execution': {'node_selector_terms': [{'match_expressions': [{'key': 'kubernetes.io/arch',
+                                                                                                         'operator': 'In',
+                                                                                                         'values': ['amd64',
+                                                                                                                    'arm64',
+                                                                                                                    'ppc64le',
+                                                                                                                    's390x']},
+                                                                                                        {'key': 'kubernetes.io/os',
+                                                                                                         'operator': 'In',
+                                                                                                         'values': ['linux']}],
+                                                                                  'match_fields': None}]}}</td>
+                    
+                    <td>key=kubernetes.io/arch, effect=NoSchedule, key=kubernetes.io/arch, effect=NoSchedule, key=kubernetes.io/arch, effect=NoSchedule, key=kubernetes.io/arch, effect=NoSchedule</td>
+                    
+                    <td>None</td>
+                    
+                </tr>
+                
+                <tr>
+                    
+                    <td>dynatrace</td>
+                    
+                    <td>dynatrace-webhook</td>
+                    
+                    <td>2</td>
+                    
+                    <td>709825985650.dkr.ecr.us-east-1.amazonaws.com/dynatrace/dynatrace-operator:v1.4.1-1</td>
+                    
+                    <td>{'preferred_during_scheduling_ignored_during_execution': None,
+ 'required_during_scheduling_ignored_during_execution': {'node_selector_terms': [{'match_expressions': [{'key': 'kubernetes.io/arch',
+                                                                                                         'operator': 'In',
+                                                                                                         'values': ['amd64',
+                                                                                                                    'arm64',
+                                                                                                                    'ppc64le',
+                                                                                                                    's390x']},
+                                                                                                        {'key': 'kubernetes.io/os',
+                                                                                                         'operator': 'In',
+                                                                                                         'values': ['linux']}],
+                                                                                  'match_fields': None}]}}</td>
+                    
+                    <td>key=kubernetes.io/arch, effect=NoSchedule, key=kubernetes.io/arch, effect=NoSchedule, key=kubernetes.io/arch, effect=NoSchedule, key=kubernetes.io/arch, effect=NoSchedule</td>
+                    
+                    <td>None</td>
+                    
+                </tr>
+                
+                <tr>
+                    
+                    <td>falcon-kac</td>
+                    
+                    <td>falcon-kac</td>
+                    
+                    <td>1</td>
+                    
+                    <td>registry.crowdstrike.com/falcon-kac/us-1/release/falcon-kac:7.23.0-2103.container.x86_64.Release.US-1, registry.crowdstrike.com/falcon-kac/us-1/release/falcon-kac:7.23.0-2103.container.x86_64.Release.US-1, registry.crowdstrike.com/falcon-kac/us-1/release/falcon-kac:7.23.0-2103.container.x86_64.Release.US-1</td>
+                    
+                    <td>{'preferred_during_scheduling_ignored_during_execution': None,
+ 'required_during_scheduling_ignored_during_execution': {'node_selector_terms': [{'match_expressions': [{'key': 'kubernetes.io/arch',
+                                                                                                         'operator': 'In',
+                                                                                                         'values': ['amd64']}],
+                                                                                  'match_fields': None}]}}</td>
+                    
+                    <td>None</td>
+                    
+                    <td>{'kubernetes.io/os': 'linux'}</td>
+                    
+                </tr>
+                
+                <tr>
+                    
+                    <td>kube-system</td>
+                    
+                    <td>aws-cluster-autoscaler</td>
+                    
+                    <td>1</td>
+                    
+                    <td>registry.k8s.io/autoscaling/cluster-autoscaler:v1.28.2</td>
+                    
+                    <td>None</td>
+                    
+                    <td>None</td>
+                    
+                    <td>None</td>
+                    
+                </tr>
+                
+                <tr>
+                    
+                    <td>kube-system</td>
+                    
+                    <td>aws-load-balancer-controller</td>
+                    
+                    <td>2</td>
+                    
+                    <td>602401143452.dkr.ecr.us-west-2.amazonaws.com/amazon/aws-load-balancer-controller:v2.4.5</td>
+                    
+                    <td>None</td>
+                    
+                    <td>None</td>
+                    
+                    <td>{'kubernetes.io/os': 'linux'}</td>
+                    
+                </tr>
+                
+                <tr>
+                    
+                    <td>kube-system</td>
+                    
+                    <td>coredns</td>
+                    
+                    <td>2</td>
+                    
+                    <td>602401143452.dkr.ecr.us-east-1.amazonaws.com/eks/coredns:v1.11.4-eksbuild.2</td>
+                    
+                    <td>{'preferred_during_scheduling_ignored_during_execution': None,
+ 'required_during_scheduling_ignored_during_execution': {'node_selector_terms': [{'match_expressions': [{'key': 'kubernetes.io/os',
+                                                                                                         'operator': 'In',
+                                                                                                         'values': ['linux']},
+                                                                                                        {'key': 'kubernetes.io/arch',
+                                                                                                         'operator': 'In',
+                                                                                                         'values': ['amd64',
+                                                                                                                    'arm64']}],
+                                                                                  'match_fields': None}]}}</td>
+                    
+                    <td>key=node-role.kubernetes.io/control-plane, effect=NoSchedule, key=CriticalAddonsOnly, effect=None</td>
+                    
+                    <td>None</td>
+                    
+                </tr>
+                
+                <tr>
+                    
+                    <td>kube-system</td>
+                    
+                    <td>efs-csi-controller</td>
+                    
+                    <td>2</td>
+                    
+                    <td>amazon/aws-efs-csi-driver:v1.7.0, public.ecr.aws/eks-distro/kubernetes-csi/external-provisioner:v3.5.0-eks-1-27-3, public.ecr.aws/eks-distro/kubernetes-csi/livenessprobe:v2.10.0-eks-1-27-3</td>
+                    
+                    <td>None</td>
+                    
+                    <td>None</td>
+                    
+                    <td>{'kubernetes.io/os': 'linux'}</td>
+                    
+                </tr>
+                
+                <tr>
+                    
+                    <td>kube-system</td>
+                    
+                    <td>metrics-server</td>
+                    
+                    <td>1</td>
+                    
+                    <td>registry.k8s.io/metrics-server/metrics-server:v0.7.2</td>
+                    
+                    <td>None</td>
+                    
+                    <td>None</td>
+                    
+                    <td>None</td>
+                    
+                </tr>
+                
+                <tr>
+                    
+                    <td>monitoring</td>
+                    
+                    <td>jaeger-jaeger-operator</td>
+                    
+                    <td>1</td>
+                    
+                    <td>jaegertracing/jaeger-operator:1.46.0</td>
+                    
+                    <td>None</td>
+                    
+                    <td>None</td>
+                    
+                    <td>{'kubernetes.io/os': 'linux'}</td>
+                    
+                </tr>
+                
+                <tr>
+                    
+                    <td>monitoring</td>
+                    
+                    <td>jaeger-jaeger-operator-jaeger-collector</td>
+                    
+                    <td>1</td>
+                    
+                    <td>jaegertracing/jaeger-collector:1.46.0</td>
+                    
+                    <td>None</td>
+                    
+                    <td>None</td>
+                    
+                    <td>None</td>
+                    
+                </tr>
+                
+                <tr>
+                    
+                    <td>monitoring</td>
+                    
+                    <td>jaeger-jaeger-operator-jaeger-query</td>
+                    
+                    <td>1</td>
+                    
+                    <td>jaegertracing/jaeger-query:1.46.0</td>
+                    
+                    <td>None</td>
+                    
+                    <td>None</td>
+                    
+                    <td>None</td>
+                    
+                </tr>
+                
+            </tbody>
+        </table>
+    </div>
+</body>
+</html>
