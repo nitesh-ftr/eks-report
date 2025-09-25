@@ -1,2 +1,5 @@
 venv
 test.json
+.idea
+*.html
+*.xlsx
